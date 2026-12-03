@@ -1,0 +1,22 @@
+{
+ "order": [
+  "fullnat",
+  "emp",
+  "summary",
+  "balance",
+  "industry",
+  "robust",
+  "mc",
+  "pretest",
+  "level",
+  "asym",
+  "dol",
+  "mech",
+  "select",
+  "crossholm",
+  "het",
+  "recovery",
+  "trade",
+  "other"
+ ]
+}
