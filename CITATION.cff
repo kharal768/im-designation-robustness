@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article and this archive."
+title: "Replication code: Does intelligent-manufacturing designation change how firms absorb external shocks?"
+type: software
+authors:
+  - family-names: Imran
+    given-names: Muhammad
+    affiliation: "College of Economics and Management, Tianjin University"
+  - family-names: He
+    given-names: Zhen
+    affiliation: "College of Economics and Management, Tianjin University"
+  - family-names: Zaidi
+    given-names: Fatima Sehar
+    affiliation: "College of Economics and Management, Tianjin University"
+keywords: [intelligent manufacturing, robustness, MIIT, stacked difference-in-differences, China]

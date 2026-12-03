@@ -1,0 +1,9 @@
+# Versions installed in the environment in which the verification runs were made (Python 3.13)
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+pyfixest==0.70.0
+matplotlib==3.11.2
+pyarrow==26.0.1
+openpyxl==3.1.5
+pyreadr==0.5.9

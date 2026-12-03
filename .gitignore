@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Licensed data and derivatives
+data_private/
+*.dta
+*.parquet
+*.RData
+*.zip
+
+# Generated results
+outputs/
+paper/figures/
+paper/online_appendix.tex
+paper/*.pdf
+*.log
+*.aux
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
